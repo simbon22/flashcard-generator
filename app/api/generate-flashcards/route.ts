@@ -16,7 +16,7 @@ export async function POST(req: Request) {
 
   // Chiamata a Groq (AI)
   const completion = await groq.chat.completions.create({
-    model: 'llama-3.3-70b-versatile',  // Modello AI
+    model: 'openai/gpt-oss-120b',  // Modello AI
     messages: [{ role: 'user', content: prompt }],
     temperature: 0.7,
   });
