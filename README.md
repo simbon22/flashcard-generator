@@ -35,3 +35,19 @@ git clone https://github.com/tuousername/flashcard-generator.git
 cd flashcard-generator
 npm install
 ```
+
+Crea il file `.env.local` nella root con la tua chiave:
+```
+GROQ_API_KEY=la_tua_chiave_groq
+```
+
+Avvia il server di sviluppo:
+```bash
+npm run dev
+```
+
+Apri [http://localhost:3000](http://localhost:3000) per vedere l'app.
+
+## Note
+
+Le flashcard e i mazzi sono salvati in `localStorage`: dati persistenti solo nel browser locale, nessun backend/database.
